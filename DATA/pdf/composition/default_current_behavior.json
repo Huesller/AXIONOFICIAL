@@ -1,0 +1,125 @@
+{
+  "appearance_profile": "editorial",
+  "category_image_strategy": "current_behavior",
+  "component_profile": {
+    "components": [
+      {
+        "id": "category_title",
+        "image_strategy": "none",
+        "kind": "category_title",
+        "metadata": {},
+        "order": 10,
+        "slot": "category_header",
+        "style": {},
+        "visible": true
+      },
+      {
+        "id": "category_image",
+        "image_strategy": "current_behavior",
+        "kind": "category_image",
+        "metadata": {},
+        "order": 20,
+        "slot": "category_media",
+        "style": {},
+        "visible": false
+      },
+      {
+        "id": "product_title",
+        "image_strategy": "none",
+        "kind": "product_title",
+        "metadata": {},
+        "order": 30,
+        "slot": "product_card_body",
+        "style": {},
+        "visible": true
+      },
+      {
+        "id": "product_code",
+        "image_strategy": "none",
+        "kind": "product_code",
+        "metadata": {},
+        "order": 40,
+        "slot": "product_card_body",
+        "style": {},
+        "visible": true
+      },
+      {
+        "id": "product_brand",
+        "image_strategy": "none",
+        "kind": "product_brand",
+        "metadata": {},
+        "order": 50,
+        "slot": "product_card_body",
+        "style": {},
+        "visible": true
+      },
+      {
+        "id": "product_application",
+        "image_strategy": "none",
+        "kind": "product_application",
+        "metadata": {},
+        "order": 60,
+        "slot": "product_card_body",
+        "style": {},
+        "visible": true
+      },
+      {
+        "id": "product_price",
+        "image_strategy": "none",
+        "kind": "product_price",
+        "metadata": {},
+        "order": 70,
+        "slot": "product_card_footer",
+        "style": {},
+        "visible": true
+      },
+      {
+        "id": "product_image",
+        "image_strategy": "current_behavior",
+        "kind": "product_image",
+        "metadata": {},
+        "order": 20,
+        "slot": "product_card_media",
+        "style": {},
+        "visible": true
+      },
+      {
+        "id": "product_card",
+        "image_strategy": "none",
+        "kind": "product_card",
+        "metadata": {},
+        "order": 10,
+        "slot": "product_grid",
+        "style": {},
+        "visible": true
+      }
+    ],
+    "metadata": {
+      "compatibility": "preserve_current_visual_result"
+    }
+  },
+  "description": "Preserves current catalog behavior while enabling profile selection.",
+  "id": "default_current_behavior",
+  "layout_strategy": "category_vehicle_product_grid",
+  "metadata": {},
+  "name": "Default current behavior",
+  "policy": {
+    "metadata": {
+      "compatibility": "preserve_current_visual_result"
+    },
+    "show_application": true,
+    "show_brand": true,
+    "show_category_banner": false,
+    "show_category_description": false,
+    "show_category_image": false,
+    "show_code": true,
+    "show_price": true,
+    "show_product_image": true,
+    "show_vehicle_on_category": true,
+    "show_vehicle_on_product": false
+  },
+  "product_image_strategy": "current_behavior",
+  "prompt_profile": "current_behavior",
+  "schema": "AXION_COMPOSITION_PROFILE",
+  "schema_version": 2
+}

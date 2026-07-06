@@ -1,0 +1,13 @@
+# AXION V10 Cleanstart
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+*.bak
+outputs/
+cache/
+exports/
+AXION_DATA_V10/
+AXION_DATA_V10_CLEANSTART/

@@ -1,0 +1,15 @@
+{
+  "data_dir": "DATA",
+  "projects": "projects",
+  "assets": "assets",
+  "product_thumbs": "assets/product_thumbs",
+  "vehicle_media": "assets/vehicle_media",
+  "brand_logos": "assets/brand_logos",
+  "pdf_composition": "pdf/composition",
+  "cache": "cache",
+  "exports": "exports",
+  "logs": "logs",
+  "build": "AXION V10 Cleanstart Foundation",
+  "schema_version": "10.0",
+  "data_version": "10.0"
+}

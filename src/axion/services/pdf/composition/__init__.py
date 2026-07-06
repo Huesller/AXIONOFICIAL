@@ -1,0 +1,65 @@
+from axion.services.pdf.composition.models import (
+    CatalogPolicy,
+    CompositionProfile,
+    ImageStrategy,
+    LayoutStrategy,
+    PromptProfile,
+    CatalogComponentKind,
+    CatalogComponentProfile,
+    CatalogComponentSlot,
+    CatalogComponentSpec,
+    auto_parts_category_vehicle_component_profile,
+    default_component_profile,
+    product_vehicle_component_profile,
+)
+from axion.services.pdf.composition.registry import (
+    CURRENT_CLIENT_PROFILE_ID,
+    DEFAULT_PROFILE_ID,
+    CatalogCompositionProfileRegistry,
+    build_default_registry,
+)
+from axion.services.pdf.composition.repository import (
+    CatalogCompositionProfileRepository,
+    safe_profile_id,
+)
+from axion.services.pdf.composition.vehicle_media import (
+    BrandMediaAsset,
+    MediaRuntimeSnapshot,
+    VehicleMediaAsset,
+    VehicleMediaRepository,
+    VehicleMediaService,
+    brand_asset_key,
+    safe_asset_id,
+    vehicle_asset_key,
+)
+from axion.services.pdf.composition.studio import LiveCatalogComposer
+
+__all__ = [
+    "CatalogPolicy",
+    "CompositionProfile",
+    "ImageStrategy",
+    "LayoutStrategy",
+    "PromptProfile",
+    "CatalogComponentKind",
+    "CatalogComponentProfile",
+    "CatalogComponentSlot",
+    "CatalogComponentSpec",
+    "auto_parts_category_vehicle_component_profile",
+    "default_component_profile",
+    "product_vehicle_component_profile",
+    "CURRENT_CLIENT_PROFILE_ID",
+    "DEFAULT_PROFILE_ID",
+    "CatalogCompositionProfileRegistry",
+    "CatalogCompositionProfileRepository",
+    "BrandMediaAsset",
+    "MediaRuntimeSnapshot",
+    "VehicleMediaAsset",
+    "VehicleMediaRepository",
+    "VehicleMediaService",
+    "brand_asset_key",
+    "safe_asset_id",
+    "vehicle_asset_key",
+    "LiveCatalogComposer",
+    "build_default_registry",
+    "safe_profile_id",
+]
